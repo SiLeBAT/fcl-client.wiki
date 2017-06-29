@@ -10,6 +10,14 @@ In the **package.json** file **lodash** version 3.10.0 is defined as an dependen
 
 # Scripts
 
-All relevant scripts are defined in **package.json** under **scripts**.
+Most relevant scripts are defined in **package.json** under **scripts**.
 
 * **start**: Builds the application and starts a web server. The compiled output is served from memory, not from disk. This means that the application being served is not located on disk in the dist folder.
+
+* **build**: Compiles the application into an output directory (dist folder).
+
+* **test**: Builds the application and then runs units tests via Karma.
+
+* **e2e**: Serves the application and then runs end-to-end tests.
+
+* **gh-pages**: Compiles the application into an output directory (dist folder) in a way that it can be deployed to GitHub Pages.
