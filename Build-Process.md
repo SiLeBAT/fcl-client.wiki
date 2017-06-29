@@ -20,4 +20,4 @@ Most relevant scripts are defined in **package.json** under **scripts**.
 
 * **e2e**: Serves the application and then runs end-to-end tests.
 
-* **gh-pages**: Compiles the application into an output directory (dist folder) in a way that it can be deployed to GitHub Pages.
+* **gh-pages**: Compiles the application into an output directory (dist folder) in a way that it can be deployed to GitHub Pages. To deploy the dist folder to GitHub Pages switch to the **gh-pages** branch and execute **deploy_dist.sh**.
