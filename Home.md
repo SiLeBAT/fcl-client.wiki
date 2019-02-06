@@ -1,1 +1,1 @@
-Welcome to the fcl-web-app wiki!
+The wiki for general purposes can be found here: [Mibi-Portal Wiki](https://github.com/SiLeBAT/mibi-portal-resources/wiki)
